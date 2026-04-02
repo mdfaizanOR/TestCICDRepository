@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite parallel="tests" name="suite">
+
+    <listeners>
+        <listener class-name="TestComponents.Listeners"/>
+    </listeners>
+
+    <test name="Framework Tests">
+        <classes>
+            <class name="Tests.LoginErrorValidation"/>
+            <class name="Tests.Login">
+                <methods>
+                    <include name="SubmitOrder"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
